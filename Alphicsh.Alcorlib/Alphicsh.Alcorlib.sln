@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alphicsh.Alcorlib.Testing.S
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alphicsh.Alcorlib.Testing.Integration", "Alphicsh.Alcorlib.Testing.Integration\Alphicsh.Alcorlib.Testing.Integration.csproj", "{1D492430-70F3-4D91-9887-4F52BBD66165}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alphicsh.Alcorlib.Testing.Integration.Tests", "Alphicsh.Alcorlib.Testing.Integration.Tests\Alphicsh.Alcorlib.Testing.Integration.Tests.csproj", "{6755039A-C811-42F3-B5F5-473461EFB5E1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -51,6 +53,10 @@ Global
 		{1D492430-70F3-4D91-9887-4F52BBD66165}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1D492430-70F3-4D91-9887-4F52BBD66165}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1D492430-70F3-4D91-9887-4F52BBD66165}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6755039A-C811-42F3-B5F5-473461EFB5E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6755039A-C811-42F3-B5F5-473461EFB5E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6755039A-C811-42F3-B5F5-473461EFB5E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6755039A-C811-42F3-B5F5-473461EFB5E1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
