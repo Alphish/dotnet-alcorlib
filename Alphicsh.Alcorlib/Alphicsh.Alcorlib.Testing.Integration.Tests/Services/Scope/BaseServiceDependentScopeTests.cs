@@ -1,6 +1,4 @@
-﻿using Alphicsh.Alcorlib.Testing.Services;
-
-namespace Alphicsh.Alcorlib.Testing.Integration.Services.Scope;
+﻿namespace Alphicsh.Alcorlib.Testing.Services.Scope;
 
 [TestMethodOrderer(typeof(ScopeTestMethodOrderer))]
 [TestClass(DisableParallelization = true)]
