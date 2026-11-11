@@ -1,7 +1,7 @@
 ﻿using Xunit.Sdk;
 using Xunit.v3;
 
-namespace Alphicsh.Alcorlib.Testing.Integration.Services.Scope;
+namespace Alphicsh.Alcorlib.Testing.Services.Scope;
 
 public class ScopeTestMethodOrderer : ITestMethodOrderer
 {

@@ -1,6 +1,4 @@
-﻿using Alphicsh.Alcorlib.Testing.Services;
-
-namespace Alphicsh.Alcorlib.Testing.Integration.Services.Access;
+﻿namespace Alphicsh.Alcorlib.Testing.Services.Access;
 
 public class BaseServiceDependentAccessTests
     : BaseServiceDependentTest<AccessTestProviderFixture>, IClassFixture<AccessTestProviderFixture>

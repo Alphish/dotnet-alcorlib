@@ -1,7 +1,6 @@
-﻿using Alphicsh.Alcorlib.Testing.Services;
-using Microsoft.Extensions.DependencyInjection;
+﻿using Microsoft.Extensions.DependencyInjection;
 
-namespace Alphicsh.Alcorlib.Testing.Integration.Services.Scope;
+namespace Alphicsh.Alcorlib.Testing.Services.Scope;
 
 public class ScopeTestProviderFixture : ServiceProviderFixture
 {

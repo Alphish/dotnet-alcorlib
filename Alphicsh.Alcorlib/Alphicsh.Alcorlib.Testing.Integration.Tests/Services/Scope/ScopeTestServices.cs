@@ -1,4 +1,4 @@
-﻿namespace Alphicsh.Alcorlib.Testing.Integration.Services.Scope;
+﻿namespace Alphicsh.Alcorlib.Testing.Services.Scope;
 
 public static class ScopeTestServices
 {

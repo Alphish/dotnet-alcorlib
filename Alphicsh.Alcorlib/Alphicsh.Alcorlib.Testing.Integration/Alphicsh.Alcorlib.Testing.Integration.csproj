@@ -13,4 +13,8 @@
     <PackageReference Include="xunit.v3.extensibility.core" Version="4.0.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Alphicsh.Alcorlib.Abstractions\Alphicsh.Alcorlib.Abstractions.csproj" />
+  </ItemGroup>
+
 </Project>

@@ -1,7 +1,6 @@
-﻿using Alphicsh.Alcorlib.Testing.Services;
-using Microsoft.Extensions.DependencyInjection;
+﻿using Microsoft.Extensions.DependencyInjection;
 
-namespace Alphicsh.Alcorlib.Testing.Integration.Services.Access;
+namespace Alphicsh.Alcorlib.Testing.Services.Access;
 
 public class AccessTestProviderFixture : ServiceProviderFixture
 {
