@@ -19,6 +19,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alphicsh.Alcorlib.Testing.I
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alphicsh.Alcorlib.Testing.Integration.Tests", "Alphicsh.Alcorlib.Testing.Integration.Tests\Alphicsh.Alcorlib.Testing.Integration.Tests.csproj", "{6755039A-C811-42F3-B5F5-473461EFB5E1}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Testing", "Testing", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -60,6 +62,14 @@ Global
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C564AC05-A7B0-48B2-808F-6C3F56D17786} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{5E3FF19D-6114-4E4B-B25D-6CDEB9D04038} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{93859AB8-FB50-4B88-8C36-E8E18DC669F1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{34FD0D30-1F7C-44CE-9AF9-772593FC3B4B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1D492430-70F3-4D91-9887-4F52BBD66165} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{6755039A-C811-42F3-B5F5-473461EFB5E1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {47B2EE9D-F6ED-4014-A045-0121218F6ABB}
