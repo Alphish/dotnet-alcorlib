@@ -151,6 +151,34 @@ public class ScenarioFixtureTests
         Assert.Throws<IsTypeException>(retrieveAttempt);
     }
 
+    [Fact]
+    public void ValueStore_ShouldHandleMissingValueWithTryGetValue()
+    {
+        var fixture = new ScenarioFixture();
+        Assert.False(fixture.TryGetValue<string>("TEST", out var retrieved));
+        Assert.Null(retrieved);
+    }
+
+    [Fact]
+    public void ValueStore_ShouldReceiveExistingValueWithTryGetValue()
+    {
+        var fixture = new ScenarioFixture();
+        fixture.SetValue("TEST", "Lorem");
+
+        Assert.True(fixture.TryGetValue<string>("TEST", out var retrieved));
+        Assert.Equal("Lorem", retrieved);
+    }
+
+    [Fact]
+    public void ValueStore_ShouldFailToGetMistypedValueEvenWithTryGetValue()
+    {
+        var fixture = new ScenarioFixture();
+        fixture.SetValue("TEST", 123);
+
+        Action retrieveAttempt = () => fixture.TryGetValue<string>("TEST", out var retrieved);
+        Assert.Throws<IsTypeException>(retrieveAttempt);
+    }
+
     // -------
     // Helpers
     // -------
