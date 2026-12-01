@@ -102,7 +102,29 @@ public class ScenarioFixture : IScenarioFixture
     public T? GetValue<T>(string key)
     {
         var value = GetValue(key);
-        return object.Equals(value, default(T)) ? default(T) : Assert.IsType<T>(value);
+        return object.Equals(value, default(T)) ? default(T) : Assert.IsType<T>(value, exactMatch: false);
+    }
+
+    public bool TryGetValue(string key, out object? value)
+    {
+        value = null;
+        if (!StoredValues.TryGetValue(key, out var foundValue))
+            return false;
+
+        value = foundValue;
+        return true;
+    }
+
+    public bool TryGetValue<T>(string key, out T? value)
+    {
+        value = default(T);
+        if (!TryGetValue(key, out var foundValue))
+            return false;
+
+        if (!object.Equals(foundValue, default(T)))
+            value = Assert.IsType<T>(foundValue, exactMatch: false);
+
+        return true;
     }
 
     public void SetValue(string key, object? value)
